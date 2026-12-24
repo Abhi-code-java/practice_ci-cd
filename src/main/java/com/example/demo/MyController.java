@@ -5,13 +5,13 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-@RequestMapping("/api/")
+@RequestMapping("/api")
 @RestController
 public class MyController {
 
-@GetMapping()
-    public static ResponseEntity<String> getRequest(){
-    return ResponseEntity.ok("you are in system");
-}
+    @GetMapping("/hello")
+    public static ResponseEntity<String> gethello(){
+        return ResponseEntity.ok("you are in system bro");
+    }
 
 }
