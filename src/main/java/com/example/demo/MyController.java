@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class MyController {
 
 @GetMapping()
-    public ResponseEntity<String> getRequest(){
+    public static ResponseEntity<String> getRequest(){
     return ResponseEntity.ok("you are in system");
 }
 
